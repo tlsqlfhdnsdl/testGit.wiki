@@ -1,4 +1,4 @@
-This document is for GitHub beginners.
+This document is for GitHub beginners.  
 Let's take a look at What GitHub is, Why people use this, How we can use this.
 
 ***
