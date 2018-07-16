@@ -99,14 +99,23 @@ git config --list
 vi ~/.gitconfig`  
 
 4. local과 remote repository(origin)를 연결한다.  
-local과 remote repo의 연결만 함
+local과 remote repo의 연결만 함  
 `git remote add (<option>) <name> <url>`  
-local과 remote repo의 연결과 함께 remote repo의 내용도 가져옴
+local과 remote repo의 연결과 함께 remote repo의 내용도 가져옴  
 `git clone <url>`  
 _remote의 name과 default branch name은 관습적으로 각각 origin과 master다._  
 
-5. branch를 만든다.
-`git branch <~>`
+5. branch를 확인한다.
+`git branch`  
+branch를 만든다.  
+`git branch <~>`  
+branch를 삭제한다.  
+'git branch -d <~>'  
+
+6. branch간 이동한다.  
+`git checkout <~>`  
+remote repo의 branch를 local repo branch에 넣는다.  
+₩git checkout -b <local repo name> <remote repo name>₩
 
 
 ## Git branching 전략
