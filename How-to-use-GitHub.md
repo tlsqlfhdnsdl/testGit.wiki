@@ -126,9 +126,32 @@ remote repo의 이름 그대로 local branch를 생성한다.
 8. 변화된 파일을 local에 올린다.  
 `git add ~.c` `git add ~.txt`  
 모든 txt파일을 올린다.  
-`git add "*.txt"`
+`git add "*.txt"`  
 모든 변화를 반영한다.  
 `git add .`  
+
+9. 로컬에 올린 파일에 대한 comment를 작성한다.  
+`git commit -m "~"`  
+_m은 message를 의미_  
+
+10. 변경사항을 remote repo.에 올린다.  
+`git push`  
+변경사항을 강제로 올려 덮어쓴다.  
+`git push -f`  
+remote repo. 내 특정 branch로 이동하게 설정한다.  
+`git push --set-upstream <~>`  
+
+11. remote repo.의 내용을 가져온다.  
+`git pull origin master`  
+_git clone은 repository 전체를 가져오고, git pull은 내용만 가져온다_  
+
+12. 변화된 점을 확인한다. 
+`git diff HEAD`  
+_HEAD는 most recent commit을 의미한다_  
+
+13. merge한다.  
+A branch에서 B branch로 merge하려고 할 때
+`git merge B`  
 
 ## Git branching 전략
 > Reference: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html  
