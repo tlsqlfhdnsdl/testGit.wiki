@@ -55,6 +55,7 @@ Generally, no information is needed from another computer on your network (Git-s
 
 ## Git 명령어
 > Reference: https://nolboo.kim/blog/2013/10/06/github-for-beginner  
+  
 **git init**: 깃 저장소를 초기화한다. 저장소나 디렉토리 안에서 이 명령을 실행하기 전까지는 그냥 일반 폴더이다. 이것을 입력한 후에야 추가적인 깃 명령어들을 줄 수 있다.
 
 **git config**: “configure”의 준말, 처음에 깃을 설정할 때 가장 유용하다.
