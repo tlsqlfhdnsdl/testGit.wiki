@@ -110,13 +110,25 @@ _remote의 name과 default branch name은 관습적으로 각각 origin과 maste
 branch를 만든다.  
 `git branch <~>`  
 branch를 삭제한다.  
-'git branch -d <~>'  
+`git branch -d <~>`  
 
 6. branch간 이동한다.  
 `git checkout <~>`  
 remote repo의 branch를 local repo branch에 넣는다.  
-₩git checkout -b <local repo name> <remote repo name>₩
+`git checkout -b <local repo name> <remote repo name>`  
+remote repo의 이름 그대로 local branch를 생성한다.  
+`git checkout -t <remote repo name>`  
 
+7. 현재 상태를 확인한다.  
+`git status`  
+`git log`  
+
+8. 변화된 파일을 local에 올린다.  
+`git add ~.c` `git add ~.txt`  
+모든 txt파일을 올린다.  
+`git add "*.txt"`
+모든 변화를 반영한다.  
+`git add .`  
 
 ## Git branching 전략
 > Reference: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html  
