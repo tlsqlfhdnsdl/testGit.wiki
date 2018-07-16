@@ -87,7 +87,7 @@ Generally, no information is needed from another computer on your network (Git-s
 **git pull**: 로컬 컴퓨터에서 작업할 때, 작업하고 있는 저장소의 최신 버전을 원하면, 이 명령어로 깃허브로부터 변경사항을 다운로드한다(“pull”).  
 
 ### Git Command를 활용한 실습
-1. 로컬에서 디렉토리를 만든다.
+1. 로컬에서 디렉토리를 만든다.  
 `mkdir <dir>`
 
 
