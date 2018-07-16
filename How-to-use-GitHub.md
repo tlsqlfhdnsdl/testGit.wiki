@@ -5,3 +5,5 @@ Let's take a look at What GitHub is, Why people use this, How we can use this.
 ## Git vs GitHub
 
 > Git is a **version control system** for tracking changes in computer files and coordinating work on those files among multiple people. (wikipedia)
+
+> GitHub Inc. is a **web-based hosting service** for version control using Git. (wikipedia)
