@@ -3,4 +3,4 @@ Let's take a look at What GitHub is, Why people use this, How we can use this.
 
 # What is GitHub?
 ## Git vs GitHub
-Git is a verson control system for tracking s
+`Git is a **version control system** for tracking changes in computer files and coordinating work on those files among multiple people. `
