@@ -42,7 +42,8 @@ Generally, no information is needed from another computer on your network (Git-s
 
 # How to use GitHub
 ## 기본개념
-> Reference: https://nolboo.kim/blog/2013/10/06/github-for-beginner
+> Reference: https://nolboo.kim/blog/2013/10/06/github-for-beginner  
+
 **커맨트 라인(Command Line)**: 깃 명령어를 입력할 때 사용하는 컴퓨터 프로그램. 맥에선 터미널이라고 한다. PC에선 기본적인 프로그램이 아니어서 처음엔 깃을 다운로드해야 한다(다음 섹션에서 다룰 것이다). 두 경우 모두 마우스를 사용하는 것이 아닌 프롬프트로 알려진 텍스트 기반 명령어를 입력한다.
 
 **저장소(Repository)**: 프로젝트가 거주(live)할 수 있는 디렉토리나 저장 공간. 깃허브 사용자는 종종 “repo”로 줄여서 사용한다. 당신의 컴퓨터 안의 로컬 폴더가 될 수도 있고, 깃허브나 다른 온라인 호스트의 저장 공간이 될 수도 있다. 저장소 안에 코드 화일, 텍스트 화일, 이미지 화일을 저장하고, 이름붙일 수 있다.
