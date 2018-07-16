@@ -1,5 +1,5 @@
 This document is for GitHub beginners.  
-Let's take a look at What GitHub is, Why people use this, How to use this.
+Let's take a look at What GitHub is, Why people use this, and How to use this.
 
 # What is GitHub?
 ## Git vs GitHub
