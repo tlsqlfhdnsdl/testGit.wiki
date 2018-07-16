@@ -87,8 +87,26 @@ Generally, no information is needed from another computer on your network (Git-s
 **git pull**: 로컬 컴퓨터에서 작업할 때, 작업하고 있는 저장소의 최신 버전을 원하면, 이 명령어로 깃허브로부터 변경사항을 다운로드한다(“pull”).  
 
 ### Git Command를 활용한 실습
-1. 로컬에서 디렉토리를 만든다.  
-`mkdir <dir>`
+1. local에서 디렉토리를 만든다.  
+`mkdir <~>`  
+
+2. 원하는 디렉토리에서 git을 시작한다.  
+`git init`  
+
+3. git을 설정한다.  
+`git config <~>  
+git config --list
+vi ~/.gitconfig`  
+
+4. local과 remote repository(origin)를 연결한다.  
+local과 remote repo의 연결만 함
+`git remote add (<option>) <name> <url>`  
+local과 remote repo의 연결과 함께 remote repo의 내용도 가져옴
+`git clone <url>`  
+_remote의 name과 default branch name은 관습적으로 각각 origin과 master다._  
+
+5. branch를 만든다.
+`git branch <~>`
 
 
 ## Git branching 전략
