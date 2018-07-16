@@ -1,5 +1,5 @@
 This document is for GitHub beginners.  
-Let's take a look at What GitHub is, Why people use this, How we can use this.
+Let's take a look at What GitHub is, Why people use this, How to use this.
 
 # What is GitHub?
 ## Git vs GitHub
@@ -35,4 +35,6 @@ In Short, Git is language(or system) and GitHub is platform.
 #### 2. 오류가 나도 어떤 피해 없이 오류가 나기 전 상태로 복구할 수 있다.
 #### 3. 협업이 쉬워진다
 #### 4. 대부분의 작업 및 연산이 로컬에서 이루어진다.  
-Generally, no information is needed from another computer on your network (Git-scm.com)
+Generally, no information is needed from another computer on your network (Git-scm.com)  
+
+# How to use GitHub
