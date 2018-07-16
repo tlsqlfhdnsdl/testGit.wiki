@@ -9,3 +9,7 @@ Let's take a look at What GitHub is, Why people use this, How we can use this.
 > GitHub Inc. is a **web-based hosting service** for version control using Git. (wikipedia)
 
 In Short, Git is language(or system) and GitHub is platform.
+
+# Why we use GitHub?
+## Why we use Git?
+
