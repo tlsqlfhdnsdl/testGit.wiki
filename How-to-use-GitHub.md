@@ -49,3 +49,13 @@ Generally, no information is needed from another computer on your network (Git-s
 **커밋(Commit)**: 깃에게 파워를 주는 명령이다. 커밋하면, 그 시점의 당신의 저장소의 “스냅샷”을 찍어, 프로젝트를 이전의 어떠한 상태로든 재평가하거나 복원할 수 있는 체크포인트를 가질 수 있다.
 
 **브랜치(Branch)**: 여러 명이 하나의 프로젝트에서 깃 없이 작업하는 것이 얼마나 혼란스러울 것인가? 일반적으로, 작업자들은 메인 프로젝트의 브랜치를 따와서(branch off), 자신이 변경하고 싶은 자신만의 버전을 만든다. 작업을 끝낸 후, 프로젝트의 메인 디렉토리인 “master”에 브랜치를 다시 “Merge”한다.
+
+## Git 사용법
+![](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model/centr-decentr.png)
+
+## Git branching 전략
+> Reference: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html  
+![](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model/git-branching-model.png)  
+* 먼저 배포했거나 곧 배포할(production-ready) 코드는 origin/master에 두고 관리한다.
+* 그리고 다음에 배포할 것을 개발하는 코드는 origin/develop에 두고 관리한다.  
+develop branch의 코드가 안정되고 배포할 준비가 되면 곧 master로 merge하고 배포 버전으로 태그를 단다.
