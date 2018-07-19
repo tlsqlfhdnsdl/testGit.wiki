@@ -65,8 +65,8 @@ In Short, Git is language(or system) and GitHub is platform.
 ## GitHub 기본 기능  
 > Reference: https://www.zerocho.com/category/Git/post/581042fdcae2d100152ceae6 
  
-https://github.com/tlsqlfhdnsdl/testGit/wiki/How-to-use-GitHub/_edit  
-이게 새로 만든 저장소의 모습입니다. 위에 보면 [이름]/gitExample으로 저장소의 이름이 나와 있고, 오른쪽에는 Watch, Star, Fork가 있습니다. Watch는 이 저장소에 변화가 있을 때 알림이 오게 설정하는 거고, Star은 페이스북 좋아요 같은 기능이라고 보시면 됩니다. Fork는 남의 저장소를 복사하여 내 저장소에 붙여넣기하는 기능입니다.
+https://github.com/tlsqlfhdnsdl/testGit
+이게 새로 만든 저장소의 모습입니다. 위에 보면 [이름]/testGit으로 저장소의 이름이 나와 있고, 오른쪽에는 Watch, Star, Fork가 있습니다. Watch는 이 저장소에 변화가 있을 때 알림이 오게 설정하는 거고, Star은 페이스북 좋아요 같은 기능이라고 보시면 됩니다. Fork는 남의 저장소를 복사하여 내 저장소에 붙여넣기하는 기능입니다.
 
 밑에는 Code, Issues, Pull request(PR), Projects, Wiki, Pulse, Graph, Settings가 있는데 가장 많이 쓰이는 것은 앞의 세 가지입니다. Code는 현재 저장된 코드를 보여주고, Issues는 남들이 자기 저장소를 쓰는데 문제가 생길 경우 문제를 제기하는 공간입니다. 그리고 PR은 남들이 코드를 직접 수정해서 올려주는 곳입니다. PR을 통해서 남의 코드에 기여할 수도 있고 기여받을 수도 있습니다.
 
