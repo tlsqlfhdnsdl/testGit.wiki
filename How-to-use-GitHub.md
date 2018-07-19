@@ -166,7 +166,8 @@ A branch에서 B branch로 merge하려고 할 때
 
 ## Git branching 전략
 > Reference: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html  
-![](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model/git-branching-model.png)     
+![](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model/git-branching-model.png)   
+
 **master**: 먼저 배포했거나 곧 배포할(production-ready) 코드는 origin/master에 두고 관리한다. 공식적 release.  
 **develop**: 그리고 다음에 배포할 것을 개발하는 코드는 origin/develop에 두고 관리한다.  
 develop branch의 코드가 안정되고 배포할 준비가 되면 곧 master로 merge하고 배포 버전으로 태그를 단다.
