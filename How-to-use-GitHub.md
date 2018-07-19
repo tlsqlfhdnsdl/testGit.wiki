@@ -63,7 +63,8 @@ In Short, Git is language(or system) and GitHub is platform.
 이것을 Git 언어로 풀어보면 Alice는 자신의 저장소에 Bob의 저장소를 bob이라는 이름으로 추가한다는 것을 말한다. 나머지 팀원과 팀도 모두 똑같이 한다.
 
 ## GitHub 기본 기능  
-> Reference: https://www.zerocho.com/category/Git/post/581042fdcae2d100152ceae6   
+> Reference: https://www.zerocho.com/category/Git/post/581042fdcae2d100152ceae6 
+ 
 https://github.com/tlsqlfhdnsdl/testGit/wiki/How-to-use-GitHub/_edit  
 이게 새로 만든 저장소의 모습입니다. 위에 보면 [이름]/gitExample으로 저장소의 이름이 나와 있고, 오른쪽에는 Watch, Star, Fork가 있습니다. Watch는 이 저장소에 변화가 있을 때 알림이 오게 설정하는 거고, Star은 페이스북 좋아요 같은 기능이라고 보시면 됩니다. Fork는 남의 저장소를 복사하여 내 저장소에 붙여넣기하는 기능입니다.
 
