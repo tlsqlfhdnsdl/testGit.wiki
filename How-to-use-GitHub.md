@@ -170,7 +170,7 @@ A branch에서 B branch로 merge하려고 할 때
 
 **master**: 먼저 배포했거나 곧 배포할(production-ready) 코드는 origin/master에 두고 관리한다. 공식적 release.  
 **develop**: 그리고 다음에 배포할 것을 개발하는 코드는 origin/develop에 두고 관리한다.  
-develop branch의 코드가 안정되고 배포할 준비가 되면 곧 master로 merge하고 배포 버전으로 태그를 단다.
+develop branch의 코드가 안정되고 배포할 준비가 되면 곧 master로 merge하고 배포 버전으로 태그를 단다.  
 **feature**: feature 브랜치(토픽 브랜치라고도 부른다)는 다음, 아니면 다다음, 어쨌든 조만간에 배포할 기능을 개발하는 브랜치다. 기능을 개발하기 시작할 때에는 사실 언제 배포할 수 있는지 알 수 없다. feature 브랜치는 그 기능을 다 완성할 때까지 유지하고 다 완성되면 develop 브랜치로 merge한다. 다음 배포에 확실히 넣을 거라고 판단될 때 merge하고 결과가 실망스러우면 아예 버린다.  
 feature 브랜치는 보통 개발자 저장소에만 있는 브랜치고 origin에는 push하지 않는다.
 
