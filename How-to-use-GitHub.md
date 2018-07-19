@@ -61,6 +61,14 @@ Generally, no information is needed from another computer on your network (Git-s
 
 이것을 Git 언어로 풀어보면 Alice는 자신의 저장소에 Bob의 저장소를 bob이라는 이름으로 추가한다는 것을 말한다. 나머지 팀원과 팀도 모두 똑같이 한다.
 
+## GitHub 기본 기능  
+> Reference: https://www.zerocho.com/category/Git/post/581042fdcae2d100152ceae6
+https://github.com/tlsqlfhdnsdl/testGit/wiki/How-to-use-GitHub/_edit  
+이게 새로 만든 저장소의 모습입니다. 위에 보면 [이름]/gitExample으로 저장소의 이름이 나와 있고, 오른쪽에는 Watch, Star, Fork가 있습니다. Watch는 이 저장소에 변화가 있을 때 알림이 오게 설정하는 거고, Star은 페이스북 좋아요 같은 기능이라고 보시면 됩니다. Fork는 남의 저장소를 복사하여 내 저장소에 붙여넣기하는 기능입니다.
+
+밑에는 Code, Issues, Pull request(PR), Projects, Wiki, Pulse, Graph, Settings가 있는데 가장 많이 쓰이는 것은 앞의 세 가지입니다. Code는 현재 저장된 코드를 보여주고, Issues는 남들이 자기 저장소를 쓰는데 문제가 생길 경우 문제를 제기하는 공간입니다. 그리고 PR은 남들이 코드를 직접 수정해서 올려주는 곳입니다. PR을 통해서 남의 코드에 기여할 수도 있고 기여받을 수도 있습니다.
+
+
 ## Git 명령어
 > Reference: https://nolboo.kim/blog/2013/10/06/github-for-beginner  
   
@@ -85,6 +93,7 @@ Generally, no information is needed from another computer on your network (Git-s
 **git push**: 로컬 컴퓨터에서 작업하고 당신의 커밋을 깃허브에서 온라인으로도 볼 수 있기를 원한다면, 이 명령어로 깃허브에 변경사항을 “push”한다.
 
 **git pull**: 로컬 컴퓨터에서 작업할 때, 작업하고 있는 저장소의 최신 버전을 원하면, 이 명령어로 깃허브로부터 변경사항을 다운로드한다(“pull”).  
+
 
 ### Git Command를 활용한 실습
 1. local에서 디렉토리를 만든다.  
