@@ -38,7 +38,7 @@ In Short, Git is language(or system) and GitHub is platform.
 #### 2. 오류가 나도 어떤 피해 없이 오류가 나기 전 상태로 복구할 수 있다.
 #### 3. 협업이 쉬워진다
 #### 4. 대부분의 작업 및 연산이 로컬에서 이루어진다. 
-(DVCS: 중앙 서버에 있는 코드를 개발자 각자의 로컬 컴퓨터에 복사한 후, 복사된 프로젝트를 가지고 작업하고 서버에 업로드한다.)
+#### (DVCS: 중앙 서버에 있는 코드를 개발자 각자의 로컬 컴퓨터에 복사한 후, 복사된 프로젝트를 가지고 작업하고 서버에 업로드한다.)
 
 출처: http://skyfall.tistory.com/1 [Youngjoo's Skyfall])
 Generally, no information is needed from another computer on your network (Git-scm.com)  
@@ -168,7 +168,7 @@ A branch에서 B branch로 merge하려고 할 때
 ## Git branching 전략
 > Reference: http://dogfeet.github.io/articles/2011/a-successful-git-branching-model.html  
 ![](http://dogfeet.github.io/articles/2011/a-successful-git-branching-model/git-branching-model.png)     
-**master**: 먼저 배포했거나 곧 배포할(production-ready) 코드는 origin/master에 두고 관리한다.
+**master**: 먼저 배포했거나 곧 배포할(production-ready) 코드는 origin/master에 두고 관리한다. 공식적 release.  
 **develop**: 그리고 다음에 배포할 것을 개발하는 코드는 origin/develop에 두고 관리한다.  
 develop branch의 코드가 안정되고 배포할 준비가 되면 곧 master로 merge하고 배포 버전으로 태그를 단다.
 **feature**: feature 브랜치(토픽 브랜치라고도 부른다)는 다음, 아니면 다다음, 어쨌든 조만간에 배포할 기능을 개발하는 브랜치다. 기능을 개발하기 시작할 때에는 사실 언제 배포할 수 있는지 알 수 없다. feature 브랜치는 그 기능을 다 완성할 때까지 유지하고 다 완성되면 develop 브랜치로 merge한다. 다음 배포에 확실히 넣을 거라고 판단될 때 merge하고 결과가 실망스러우면 아예 버린다.  
